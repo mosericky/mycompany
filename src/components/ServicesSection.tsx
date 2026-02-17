@@ -1,11 +1,9 @@
 import { Button } from "@/components/ui/button";
-import { Check } from "lucide-react";
+import { Bold, Check } from "lucide-react";
 
 const packages = [
   {
     name: "Starter",
-    price: "KES 15,000",
-    priceRange: "- 30,000",
     description: "Perfect for small businesses needing a clean, simple online presence.",
     features: [
       "Single-page landing website",
@@ -19,8 +17,6 @@ const packages = [
   },
   {
     name: "Business (Most Popular)",
-    price: "KES 35,000",
-    priceRange: "- 75,000",
     description: "Ideal for growing businesses that need a multi-page professional website.",
     features: [
       "Up to 7 custom pages",
@@ -35,8 +31,6 @@ const packages = [
   },
   {
     name: "Premium",
-    price: "KES 80,000",
-    priceRange: "- 200,000",
     description: "For businesses that need advanced features and custom functionality.",
     features: [
       "Unlimited custom pages",
@@ -52,8 +46,6 @@ const packages = [
   },
   {
     name: "Enterprise",
-    price: "KES 250,000",
-    priceRange: "+",
     description: "Complex web applications and systems tailored to your exact requirements.",
     features: [
       "Full-stack web application",
