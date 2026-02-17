@@ -16,11 +16,10 @@ const HeroSection = () => {
       <div className="relative z-10 flex items-center justify-center h-full">
         <div className="container mx-auto px-6 text-center max-w-3xl">
           <span className="inline-block text-sm font-semibold tracking-widest uppercase text-primary mb-6">
-            Welcome to Ateka's World
+            Welcome to our Company
           </span>
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-hero-foreground mb-6 leading-tight">
-            We Build Websites That{" "}
-            <span className="text-gradient">Grow Your Business</span>
+            Where We Build Websites That Grow Your Business!
           </h1>
           <p className="text-lg sm:text-xl text-hero-foreground/75 mb-10 max-w-2xl mx-auto leading-relaxed">
             Transform your vision into reality with tailored web solutions
@@ -28,7 +27,7 @@ const HeroSection = () => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="hero" size="lg" className="rounded-full px-8 text-base" onClick={scrollToContact}>
-              Get a Free Quote →
+              Get a Free Quote 
             </Button>
             <Button
               variant="outline-hero"

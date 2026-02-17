@@ -18,7 +18,7 @@ const WhyChooseUs = () => {
             Why Choose Us
           </span>
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-6">
-            What Sets Atekas World Apart
+            What Sets Our Company Apart
           </h2>
           <p className="text-lg text-muted-foreground">
             We don't just build websites — we craft digital experiences that help your business grow.

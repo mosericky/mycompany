@@ -38,7 +38,7 @@ const Navbar = () => {
         <button onClick={() => scrollTo("#home")} className="flex items-center gap-2">
           <img src={logo} alt="Atekas World" className="w-10 h-10 rounded-full object-cover" />
           <span className="font-heading text-xl font-bold text-hero-foreground">
-            Atekas <span className="text-primary">World</span>
+            Atekas Company
           </span>
         </button>
 

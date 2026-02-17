@@ -1,4 +1,4 @@
-import { Facebook, Instagram, MessageCircle, Linkedin, Github } from "lucide-react";
+import { Facebook, Instagram, MessageCircle, Linkedin, Github, Youtube } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 const Footer = () => {
@@ -18,7 +18,7 @@ const Footer = () => {
             <div className="flex items-center gap-2 mb-4">
               <img src={logo} alt="Atekas World" className="w-10 h-10 rounded-full object-cover" />
               <span className="font-heading text-lg font-bold">
-                Atekas <span className="text-primary">World</span>
+                Ateka's company
               </span>
             </div>
             <p className="text-sm text-background/60 leading-relaxed max-w-xs">
@@ -39,6 +39,9 @@ const Footer = () => {
               </a>
               <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="w-9 h-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-primary/20 hover:text-primary transition-colors">
                 <Github size={18} />
+              </a>
+              <a href="https://www.youtube.com/@atekasworld" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-9 h-9 rounded-full bg-background/10 flex items-center justify-center hover:bg-primary/20 hover:text-primary transition-colors">
+                <Youtube size={18} />
               </a>
             </div>
           </div>
@@ -88,7 +91,7 @@ const Footer = () => {
 
         <div className="border-t border-background/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-background/50">
-            © {currentYear } Ateka's World. All rights reserved.
+            © {currentYear } Ateka's World. All rights reserved™ .
           </p>
           <div className="flex gap-6">
             <span className="text-xs text-background/50 hover:text-primary transition-colors cursor-pointer">Privacy Policy</span>
